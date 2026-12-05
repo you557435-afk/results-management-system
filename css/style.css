@@ -1,0 +1,39 @@
+body {
+  background-color: #f1f4f9;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 1.9rem;
+}
+
+.card-header {
+  font-weight: bold;
+}
+
+#errorBox {
+  min-height: 24px;
+}
+
+#studentsBox ul {
+  padding-right: 20px;
+  margin-bottom: 0;
+}
+
+#studentsBox li {
+  padding: 4px 0;
+}
+
+#reportBox .report-item {
+  border-right: 4px solid #ffc107;
+  background-color: #fffbea;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+}
